@@ -1,10 +1,10 @@
 {
-  "version": "20261227.012512-915e242",
+  "version": "20261227.013042-915e242",
   "sha": "915e2426e4d2f555aa01f49ff5de328939c75428",
   "short_sha": "915e242",
-  "size": 228128,
-  "sha256": "3ab2592f8eda0cfb187beb63577aa55bd3d6f0a502cdebb3526ac2c82ac6440d",
-  "released_at": "2026-12-27T01:25:12Z",
-  "tarball": "https://raw.githubusercontent.com/joelchamoun98-hub/-dunderrbot-releases-/main/releases/release-20261227.012512-915e242.tar.gz",
+  "size": 228159,
+  "sha256": "07fd301ff4381003d1a13dafcdc174496e54abe6821d84d4159c581a74fb3eaa",
+  "released_at": "2026-12-27T01:30:42Z",
+  "tarball": "https://raw.githubusercontent.com/joelchamoun98-hub/-dunderrbot-releases-/main/releases/release-20261227.013042-915e242.tar.gz",
   "feed_url": "https://raw.githubusercontent.com/joelchamoun98-hub/-dunderrbot-releases-/main/latest.json"
 }
